@@ -216,8 +216,8 @@ This project is a portfolio demonstration piece by Saifullah Khan.
 
 For inquiries or opportunities:
 - **Email**: saif4rmkhan@gmail.com
-- **GitHub**: [[Your GitHub Profile]](https://github.com/saif-byte)
-- **LinkedIn**: [[Your LinkedIn Profile]](https://www.linkedin.com/in/saifullahkhan-swe/)
+- **GitHub**: [[saif-byte]](https://github.com/saif-byte)
+- **LinkedIn**: [[linkedin]](https://www.linkedin.com/in/saifullahkhan-swe/)
 
 ---
 
