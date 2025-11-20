@@ -1,0 +1,47 @@
+[
+    {
+        "id": "tx_1",
+        "date": "2023-10-25",
+        "description": "Client Payment - Acme Corp",
+        "amount": 5000.00,
+        "type": "income",
+        "category": "Sales",
+        "status": "completed"
+    },
+    {
+        "id": "tx_2",
+        "date": "2023-10-24",
+        "description": "Office Supplies",
+        "amount": -120.50,
+        "type": "expense",
+        "category": "Operations",
+        "status": "completed"
+    },
+    {
+        "id": "tx_3",
+        "date": "2023-10-22",
+        "description": "Software Subscription",
+        "amount": -49.99,
+        "type": "expense",
+        "category": "Software",
+        "status": "pending"
+    },
+    {
+        "id": "tx_4",
+        "date": "2023-10-20",
+        "description": "Consulting Fee",
+        "amount": 1200.00,
+        "type": "income",
+        "category": "Services",
+        "status": "completed"
+    },
+    {
+        "id": "tx_5",
+        "date": "2023-10-18",
+        "description": "Server Costs",
+        "amount": -250.00,
+        "type": "expense",
+        "category": "Infrastructure",
+        "status": "completed"
+    }
+]

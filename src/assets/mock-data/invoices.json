@@ -1,0 +1,34 @@
+[
+    {
+        "id": "inv_001",
+        "client": "Acme Corp",
+        "date": "2023-10-01",
+        "dueDate": "2023-10-15",
+        "amount": 5000.00,
+        "status": "paid"
+    },
+    {
+        "id": "inv_002",
+        "client": "Globex Inc",
+        "date": "2023-10-05",
+        "dueDate": "2023-10-19",
+        "amount": 3200.00,
+        "status": "overdue"
+    },
+    {
+        "id": "inv_003",
+        "client": "Soylent Corp",
+        "date": "2023-10-10",
+        "dueDate": "2023-10-24",
+        "amount": 1500.00,
+        "status": "unpaid"
+    },
+    {
+        "id": "inv_004",
+        "client": "Umbrella Corp",
+        "date": "2023-10-12",
+        "dueDate": "2023-10-26",
+        "amount": 8500.00,
+        "status": "unpaid"
+    }
+]

@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --font-sans: 'Inter', sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  @apply bg-background-light text-gray-900 transition-colors duration-300;
+}
+
+.dark body {
+  @apply bg-dark-bg text-dark-text;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded-full;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  @apply bg-gray-700;
+}
+
+/* Material Overrides for Dark Mode */
+.dark .mat-mdc-card {
+  @apply bg-dark-surface text-dark-text;
+}
+
+/* Remove the bottom line from Mat Form Field */
+.mat-mdc-form-field-subscript-wrapper {
+  display: none;
+}
+
+.mat-mdc-text-field-wrapper {
+  background-color: white !important;
+}
+
+.dark .mat-mdc-text-field-wrapper {
+  background-color: #2D2D2D !important;
+  /* dark-surface */
+}
+
+/* Material Tabs Dark Mode */
+.dark .mat-mdc-tab:not(.mat-mdc-tab-disabled) .mdc-tab__text-label {
+  color: white !important;
+}
+
+.dark .mat-mdc-tab.mdc-tab--active .mdc-tab__text-label {
+  color: white !important;
+  font-weight: 600;
+}
+
+.dark .mat-mdc-tab-labels .mat-mdc-tab .mdc-tab__text-label {
+  color: white !important;
+}
+
+.dark .mdc-tab-indicator__content--underline {
+  border-color: #299D91 !important;
+  border-width: 3px;
+}
+
+/* Modern Table Styles */
+.modern-table {
+  @apply w-full border-collapse;
+
+  th.mat-mdc-header-cell {
+    @apply text-gray-500 dark:text-gray-900 text-xs font-semibold uppercase tracking-wider border-b border-gray-200 dark:border-gray-400 py-4 px-6 bg-gray-50 dark:bg-gray-400;
+  }
+
+  td.mat-mdc-cell {
+    @apply py-4 px-6 border-b border-gray-100 dark:border-gray-400 text-sm text-gray-700 dark:text-gray-900;
+  }
+
+  tr.mat-mdc-row:hover {
+    @apply bg-gray-50 dark:bg-gray-200;
+  }
+
+  tr.mat-mdc-row:last-child td {
+    @apply border-b-0;
+  }
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
